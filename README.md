@@ -32,3 +32,5 @@ Novashop, ürün CRUD işlemleri, kullanıcı kayıt/giriş sistemi ve JWT taban
 
 ## 📁 Proje Yapısı
 
+### Paket Yapısı ve Sorumluluklar
+
