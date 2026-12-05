@@ -20,6 +20,7 @@ public class UserController {
 
     // Belirli bir username'e göre kullanıcı getirir (admin/debug amaçlı kullanılabilir)
     @GetMapping("{username}")
+    @SecurityRequirement(name = "bearerAuth")
     public ResponseEntity<UserResponse> getUserByUsername(@PathVariable("username") String username) {
 
         // path variable'dan gelen username service'e gönderilir
