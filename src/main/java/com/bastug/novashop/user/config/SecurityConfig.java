@@ -33,6 +33,11 @@ public class SecurityConfig {
                         .requestMatchers("/api/v1/auth/login").permitAll()
                         .requestMatchers("/api/v1/auth/register").permitAll()
                         .requestMatchers("/api/v1/auth/refresh-token").permitAll()
+                        .requestMatchers(
+                                "/v3/api-docs/**",
+                                "/swagger-ui/**",
+                                "/swagger-ui.html"
+                        ).permitAll()
 
                         //Şifre değişikliği yalnızca oturum açıldığında yapılabilir (ADMIN ve USER)
                         .requestMatchers("/api/v1/auth/change-password").hasAnyRole("ADMIN", "USER")

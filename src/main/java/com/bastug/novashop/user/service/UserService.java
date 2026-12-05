@@ -1,4 +1,4 @@
-package com.bastug.novashop.user.interfaces;
+package com.bastug.novashop.user.service;
 
 import com.bastug.novashop.user.dto.userdto.UpdateUserRequest;
 import com.bastug.novashop.user.dto.userdto.UserResponse;

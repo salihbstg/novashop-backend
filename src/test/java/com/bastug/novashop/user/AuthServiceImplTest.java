@@ -1,5 +1,6 @@
 package com.bastug.novashop.user;
 
+import com.bastug.novashop.user.config.JwtService;
 import com.bastug.novashop.user.dto.authdto.AuthResponse;
 import com.bastug.novashop.user.dto.authdto.LoginRequest;
 import com.bastug.novashop.user.dto.authdto.RegisterRequest;
@@ -9,6 +10,7 @@ import com.bastug.novashop.user.enums.Role;
 import com.bastug.novashop.exception.ApplicationExceptionImpl;
 import com.bastug.novashop.user.mapper.UserMapper;
 import com.bastug.novashop.user.repository.UserRepository;
+import com.bastug.novashop.user.service.impl.AuthServiceImpl;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.InjectMocks;

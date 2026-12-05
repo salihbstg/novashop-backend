@@ -2,7 +2,8 @@ package com.bastug.novashop.user.controller;
 
 import com.bastug.novashop.user.dto.userdto.UpdateUserRequest;
 import com.bastug.novashop.user.dto.userdto.UserResponse;
-import com.bastug.novashop.user.interfaces.UserService;
+import com.bastug.novashop.user.service.UserService;
+import io.swagger.v3.oas.annotations.security.SecurityRequirement;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -30,6 +31,7 @@ public class UserController {
 
     // Login olmuş (JWT ile doğrulanmış) kullanıcının bilgilerini getirir
     @GetMapping("/me")
+    @SecurityRequirement(name = "bearerAuth")
     public ResponseEntity<UserResponse> getCurrentUser() {
 
         // SecurityContext içinden login olan kullanıcı alınır
@@ -40,6 +42,7 @@ public class UserController {
     }
 
     @PutMapping("/me")
+    @SecurityRequirement(name = "bearerAuth")
     public ResponseEntity<UserResponse> updateUser(@Valid @RequestBody UpdateUserRequest request) {
         return ResponseEntity
                 .status(HttpStatus.OK)

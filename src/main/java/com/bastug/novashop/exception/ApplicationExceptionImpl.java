@@ -4,7 +4,6 @@ package com.bastug.novashop.exception;
 
 public class ApplicationExceptionImpl extends RuntimeException {
 
-    // Hata mesajını dışarıdan alıp üst sınıfa (RuntimeException) gönderir
     public ApplicationExceptionImpl(String message) {
         super(message);
     }

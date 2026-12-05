@@ -1,6 +1,5 @@
 package com.bastug.novashop.user.config;
 
-import com.bastug.novashop.user.JwtService;
 import io.jsonwebtoken.JwtException;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

@@ -1,8 +1,7 @@
-package com.bastug.novashop.user.interfaces;
+package com.bastug.novashop.user.service;
 
 import com.bastug.novashop.user.dto.authdto.*;
 import com.bastug.novashop.user.dto.userdto.UserResponse;
-import org.jspecify.annotations.Nullable;
 
 public interface AuthService {
     UserResponse register(RegisterRequest registerRequest);
